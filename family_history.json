@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-05T17:29:30.443Z",
+  "updatedAt": "2026-12-05T17:30:13.670Z",
   "generationLevels": [
     "天祖辈",
     "高祖辈",
@@ -1383,13 +1383,13 @@
       "achievement": ""
     },
     {
-      "id": "p_mxaoslm8_787o0",
+      "id": "p_mxaou08q_ftnee",
       "name": "1",
       "gender": "男",
       "courtesyName": "",
       "birthDate": "",
       "deathDate": "",
-      "generation": "开伯三房",
+      "generation": "孙辈",
       "fatherId": "p_haorong",
       "motherId": "",
       "origin": "",
@@ -1402,8 +1402,8 @@
   ],
   "changeHistory": [
     {
-      "id": "p_mxaoslm9_fwgxo",
-      "time": "2026-12-05T17:28:54.129Z",
+      "id": "p_mxaou08q_vpqvh",
+      "time": "2026-12-05T17:29:59.738Z",
       "action": "新增成员",
       "detail": "新增成员：1"
     }
