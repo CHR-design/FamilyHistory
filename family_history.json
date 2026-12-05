@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-05T17:09:31.602Z",
+  "updatedAt": "2026-12-05T17:11:04.864Z",
   "generationLevels": [
     "天祖辈",
     "高祖辈",
@@ -1381,31 +1381,7 @@
       "bio": "",
       "notes": "",
       "achievement": ""
-    },
-    {
-      "id": "p_mxao2ygq_j4civ",
-      "name": "1",
-      "gender": "男",
-      "courtesyName": "",
-      "birthDate": "",
-      "deathDate": "",
-      "generation": "孙辈",
-      "fatherId": "p_haorong",
-      "motherId": "",
-      "origin": "",
-      "achievement": "",
-      "bio": "",
-      "notes": "",
-      "spouseIds": [],
-      "spouseId": ""
     }
   ],
-  "changeHistory": [
-    {
-      "id": "p_mxao2ygr_5sk3n",
-      "time": "2026-12-05T17:08:57.723Z",
-      "action": "新增成员",
-      "detail": "新增成员：1"
-    }
-  ]
+  "changeHistory": []
 }
