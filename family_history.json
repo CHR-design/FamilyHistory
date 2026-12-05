@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-05T19:24:22.963Z",
+  "updatedAt": "2026-12-05T19:25:02.967Z",
   "generationLevels": [
     "天祖辈",
     "高祖辈",
@@ -1385,8 +1385,8 @@
   ],
   "changeHistory": [
     {
-      "id": "p_mxasws7g_6ds0e",
-      "time": "2026-12-05T19:24:07.756Z",
+      "id": "p_mxasxp0v_o33gv",
+      "time": "2026-12-05T19:24:50.287Z",
       "action": "删除成员",
       "detail": "删除成员：2",
       "snapshot": {
