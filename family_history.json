@@ -6892,24 +6892,8 @@
             "bio": "",
             "notes": "",
             "achievement": ""
-          },
-          {
-            "id": "p_mxaryxex_u9t9w",
-            "name": "1",
-            "gender": "男",
-            "courtesyName": "",
-            "birthDate": "",
-            "deathDate": "",
-            "generation": "孙辈",
-            "fatherId": "p_haorong",
-            "motherId": "",
-            "origin": "",
-            "achievement": "",
-            "bio": "",
-            "notes": "",
-            "spouseIds": [],
-            "spouseId": ""
           }
+        
         ],
         "generationLevels": [
           "天祖辈",
