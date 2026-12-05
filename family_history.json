@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-05T17:08:18.626Z",
+  "updatedAt": "2026-12-05T17:09:31.602Z",
   "generationLevels": [
     "天祖辈",
     "高祖辈",
@@ -1383,13 +1383,13 @@
       "achievement": ""
     },
     {
-      "id": "p_mxao03nv_c0ae0",
+      "id": "p_mxao2ygq_j4civ",
       "name": "1",
       "gender": "男",
       "courtesyName": "",
       "birthDate": "",
       "deathDate": "",
-      "generation": "景亮子辈",
+      "generation": "孙辈",
       "fatherId": "p_haorong",
       "motherId": "",
       "origin": "",
@@ -1402,8 +1402,8 @@
   ],
   "changeHistory": [
     {
-      "id": "p_mxao03nv_lxxk4",
-      "time": "2026-12-05T17:06:44.491Z",
+      "id": "p_mxao2ygr_5sk3n",
+      "time": "2026-12-05T17:08:57.723Z",
       "action": "新增成员",
       "detail": "新增成员：1"
     }
