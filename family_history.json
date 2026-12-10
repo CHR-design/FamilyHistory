@@ -20,6 +20,14 @@
       "level": 5,
       "name": "祖辈"
     },
+    {
+      "level": 6,
+      "name": "本人"
+    },
+    {
+      "level": 7,
+      "name": "子辈"
+    }
   ],
   "people": [
     {
@@ -106,7 +114,7 @@
       "id": "p_jianguo",
       "name": "健国",
       "gender": "男",
-      "generation": "开伯长房",
+      "generation": 5,
       "fatherId": "p_haisong",
       "motherId": "",
       "spouseId": "",
@@ -116,7 +124,8 @@
       "origin": "",
       "bio": "",
       "notes": "",
-      "achievement": ""
+      "achievement": "",
+      "courtesyName": ""
     },
     {
       "id": "p_alie",
@@ -1344,7 +1353,7 @@
       "courtesyName": "",
       "birthDate": "2026-12-10",
       "deathDate": "",
-      "generation": null,
+      "generation": "",
       "fatherId": "p_haorong",
       "motherId": "",
       "origin": "",
