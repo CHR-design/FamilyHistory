@@ -63,10 +63,7 @@
     "景亮配偶",
     "景亮女辈",
     "景亮子辈",
-    {
-      "level": 1,
-      "name": "第1代"
-    }
+    "第1代"
   ],
   "people": [
     {
@@ -1383,37 +1380,6 @@
       "bio": "",
       "notes": "",
       "achievement": ""
-    },
-    {
-      "id": "p_mxatabjo_d9fzn",
-      "name": "A",
-      "gender": "男",
-      "courtesyName": "",
-      "birthDate": "",
-      "deathDate": "",
-      "generation": "孙辈",
-      "fatherId": "p_haorong",
-      "motherId": "",
-      "origin": "",
-      "achievement": "",
-      "bio": "",
-      "notes": "",
-      "spouseIds": [],
-      "spouseId": ""
-    },
-    {
-      "id": 1796896358915,
-      "name": "C",
-      "gender": "男",
-      "birthDate": "",
-      "deathDate": "",
-      "generation": 1,
-      "relation": "始祖",
-      "father": "",
-      "mother": "",
-      "spouse": "",
-      "achievements": "",
-      "lifeStory": ""
     }
   ]
 }
