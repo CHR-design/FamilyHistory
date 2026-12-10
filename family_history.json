@@ -62,7 +62,11 @@
     "景明子辈",
     "景亮配偶",
     "景亮女辈",
-    "景亮子辈"
+    "景亮子辈",
+    {
+      "level": 1,
+      "name": "第1代"
+    }
   ],
   "people": [
     {
@@ -1396,6 +1400,20 @@
       "notes": "",
       "spouseIds": [],
       "spouseId": ""
+    },
+    {
+      "id": 1796896358915,
+      "name": "C",
+      "gender": "男",
+      "birthDate": "",
+      "deathDate": "",
+      "generation": 1,
+      "relation": "始祖",
+      "father": "",
+      "mother": "",
+      "spouse": "",
+      "achievements": "",
+      "lifeStory": ""
     }
   ]
 }
