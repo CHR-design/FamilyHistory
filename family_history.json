@@ -1396,23 +1396,6 @@
       "notes": "",
       "spouseIds": [],
       "spouseId": ""
-    },
-    {
-      "id": "p_mxatabjo_d9f1n",
-      "name": "1",
-      "gender": "男",
-      "courtesyName": "",
-      "birthDate": "",
-      "deathDate": "",
-      "generation": "孙辈",
-      "fatherId": "p_haorong",
-      "motherId": "",
-      "origin": "",
-      "achievement": "",
-      "bio": "",
-      "notes": "",
-      "spouseIds": [],
-      "spouseId": ""
     }
   ]
 }
