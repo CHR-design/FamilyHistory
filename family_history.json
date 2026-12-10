@@ -2,42 +2,38 @@
   "generationLevels": [
     {
       "level": 22,
-      "name": "廿一世"
-    },
-    {
-      "level": 23,
       "name": "廿二世"
     },
     {
-      "level": 24,
+      "level": 23,
       "name": "廿三世"
     },
     {
-      "level": 25,
+      "level": 24,
       "name": "廿四世"
     },
     {
-      "level": 26,
+      "level": 25,
       "name": "廿五世"
     },
     {
-      "level": 27,
+      "level": 26,
       "name": "廿六世"
     },
     {
-      "level": 28,
+      "level": 27,
       "name": "廿七世"
     },
     {
-      "level": 29,
+      "level": 28,
       "name": "廿八世"
     },
     {
-      "level": 30,
+      "level": 29,
       "name": "廿九世"
     },
     {
-      "level": 31,
+      "level": 30,
       "name": "三十世"
     }
   ],
