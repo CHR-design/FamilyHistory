@@ -699,23 +699,6 @@
       "bio": "",
       "notes": "培德之子。",
       "achievement": ""
-    },
-    {
-      "id": "p_mxhk2e4n_3a912",
-      "name": "1",
-      "gender": "男",
-      "courtesyName": "",
-      "birthDate": "",
-      "deathDate": "",
-      "generation": 30,
-      "fatherId": "p_peizhi",
-      "motherId": "",
-      "origin": "",
-      "achievement": "",
-      "bio": "",
-      "notes": "",
-      "spouseIds": [],
-      "spouseId": ""
     }
   ]
 }
