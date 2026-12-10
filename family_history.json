@@ -699,23 +699,6 @@
       "bio": "",
       "notes": "培德之子。",
       "achievement": ""
-    },
-    {
-      "id": "p_mxhjgzbk_ao7pt",
-      "name": "1",
-      "gender": "男",
-      "courtesyName": "",
-      "birthDate": "",
-      "deathDate": "",
-      "generation": 26,
-      "fatherId": "p_kf_s1",
-      "motherId": "",
-      "origin": "",
-      "achievement": "",
-      "bio": "",
-      "notes": "",
-      "spouseIds": [],
-      "spouseId": ""
     }
   ]
 }
