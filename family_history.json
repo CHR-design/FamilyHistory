@@ -44,6 +44,7 @@
   "people": [
     {
       "id": "p_rijin",
+      "picture_id": "pic_rijin",
       "name": "日锦公",
       "gender": "男",
       "generation": 23,
@@ -63,6 +64,7 @@
     },
     {
       "id": "p_huang",
+      "picture_id": "pic_huang",
       "name": "黄氏嬷",
       "gender": "女",
       "generation": 23,
@@ -82,6 +84,7 @@
     },
     {
       "id": "p_zhenlong",
+      "picture_id": "pic_zhenlong",
       "name": "振龙",
       "gender": "男",
       "generation": 24,
@@ -99,6 +102,7 @@
     },
     {
       "id": "p_zhencun",
+      "picture_id": "pic_zhencun",
       "name": "振存",
       "gender": "男",
       "generation": 24,
@@ -116,6 +120,7 @@
     },
     {
       "id": "p_zhenmei",
+      "picture_id": "pic_zhenmei",
       "name": "振梅",
       "gender": "男",
       "generation": 24,
@@ -133,6 +138,7 @@
     },
     {
       "id": "p_zhenqi",
+      "picture_id": "pic_zhenqi",
       "name": "振其公",
       "gender": "男",
       "generation": 24,
@@ -152,6 +158,7 @@
     },
     {
       "id": "p_zumama",
+      "picture_id": "pic_zumama",
       "name": "祖嫲",
       "gender": "女",
       "generation": 24,
@@ -171,6 +178,7 @@
     },
     {
       "id": "p_kaifu",
+      "picture_id": "pic_kaifu",
       "name": "开会公",
       "gender": "男",
       "generation": 25,
@@ -190,6 +198,7 @@
     },
     {
       "id": "p_guo",
+      "picture_id": "pic_guo",
       "name": "郭氏嬷",
       "gender": "女",
       "generation": 25,
@@ -209,6 +218,7 @@
     },
     {
       "id": "p_kf_s1",
+      "picture_id": "pic_kf_s1",
       "name": "开会长子（名讳失考）",
       "gender": "男",
       "generation": 26,
@@ -226,6 +236,7 @@
     },
     {
       "id": "p_kf_s2",
+      "picture_id": "pic_kf_s2",
       "name": "开会次子（名讳失考）",
       "gender": "男",
       "generation": 26,
@@ -243,6 +254,7 @@
     },
     {
       "id": "p_kf_s3",
+      "picture_id": "pic_kf_s3",
       "name": "开会三子（名讳失考）",
       "gender": "男",
       "generation": 26,
@@ -260,6 +272,7 @@
     },
     {
       "id": "p_wenchang",
+      "picture_id": "pic_wenchang",
       "name": "文长公",
       "gender": "男",
       "generation": 26,
@@ -281,6 +294,7 @@
     },
     {
       "id": "p_kf_s5",
+      "picture_id": "pic_kf_s5",
       "name": "开会五子（名讳失考）",
       "gender": "男",
       "generation": 26,
@@ -298,6 +312,7 @@
     },
     {
       "id": "p_xukefu",
+      "picture_id": "pic_xukefu",
       "name": "徐克富嬷",
       "gender": "女",
       "generation": 26,
@@ -317,6 +332,7 @@
     },
     {
       "id": "p_xuqinjuan",
+      "picture_id": "pic_xuqinjuan",
       "name": "许勤娟",
       "gender": "女",
       "generation": 26,
@@ -336,6 +352,7 @@
     },
     {
       "id": "p_yanchao",
+      "picture_id": "pic_yanchao",
       "name": "炎朝",
       "gender": "男",
       "generation": 27,
@@ -354,6 +371,7 @@
     },
     {
       "id": "p_hanchao",
+      "picture_id": "pic_hanchao",
       "name": "汉朝",
       "gender": "男",
       "generation": 27,
@@ -372,6 +390,7 @@
     },
     {
       "id": "p_wc_d1",
+      "picture_id": "pic_wc_d1",
       "name": "文长长女",
       "gender": "女",
       "generation": 27,
@@ -390,6 +409,7 @@
     },
     {
       "id": "p_wc_d2",
+      "picture_id": "pic_wc_d2",
       "name": "文长次女",
       "gender": "女",
       "generation": 27,
@@ -408,6 +428,7 @@
     },
     {
       "id": "p_wc_d3",
+      "picture_id": "pic_wc_d3",
       "name": "文长三女",
       "gender": "女",
       "generation": 27,
@@ -426,6 +447,7 @@
     },
     {
       "id": "p_lintao",
+      "picture_id": "pic_lintao",
       "name": "林桃嬷",
       "gender": "女",
       "generation": 27,
@@ -445,6 +467,7 @@
     },
     {
       "id": "p_yanjiao",
+      "picture_id": "pic_yanjiao",
       "name": "燕娇",
       "gender": "女",
       "generation": 28,
@@ -462,6 +485,7 @@
     },
     {
       "id": "p_zhanshen",
+      "picture_id": "pic_zhanshen",
       "name": "展深",
       "gender": "男",
       "generation": 28,
@@ -481,6 +505,7 @@
     },
     {
       "id": "p_zhanquan",
+      "picture_id": "pic_zhanquan",
       "name": "展泉",
       "gender": "男",
       "generation": 28,
@@ -498,6 +523,7 @@
     },
     {
       "id": "p_zhansheng",
+      "picture_id": "pic_zhansheng",
       "name": "展盛",
       "gender": "男",
       "generation": 28,
@@ -515,6 +541,7 @@
     },
     {
       "id": "p_zhanxiong",
+      "picture_id": "pic_zhanxiong",
       "name": "展雄",
       "gender": "男",
       "generation": 28,
@@ -532,6 +559,7 @@
     },
     {
       "id": "p_zhanqun",
+      "picture_id": "pic_zhanqun",
       "name": "展群",
       "gender": "男",
       "generation": 28,
@@ -549,6 +577,7 @@
     },
     {
       "id": "p_yanzhu",
+      "picture_id": "pic_yanzhu",
       "name": "燕珠",
       "gender": "女",
       "generation": 28,
@@ -566,6 +595,7 @@
     },
     {
       "id": "p_zhanghuiying",
+      "picture_id": "pic_zhanghuiying",
       "name": "张惠英",
       "gender": "女",
       "generation": 28,
@@ -585,6 +615,7 @@
     },
     {
       "id": "p_miaozhi",
+      "picture_id": "pic_miaozhi",
       "name": "妙芝",
       "gender": "女",
       "generation": 29,
@@ -602,6 +633,7 @@
     },
     {
       "id": "p_qiaozhi",
+      "picture_id": "pic_qiaozhi",
       "name": "巧芝",
       "gender": "女",
       "generation": 29,
@@ -619,6 +651,7 @@
     },
     {
       "id": "p_yingzhi",
+      "picture_id": "pic_yingzhi",
       "name": "映芝",
       "gender": "女",
       "generation": 29,
@@ -638,6 +671,7 @@
     },
     {
       "id": "p_yongjia",
+      "picture_id": "pic_yongjia",
       "name": "永佳",
       "gender": "男",
       "generation": 29,
@@ -657,6 +691,7 @@
     },
     {
       "id": "p_peide",
+      "picture_id": "pic_peide",
       "name": "培德",
       "gender": "男",
       "generation": 30,
@@ -676,6 +711,7 @@
     },
     {
       "id": "p_peizhi",
+      "picture_id": "pic_peizhi",
       "name": "培智",
       "gender": "男",
       "generation": 30,
@@ -693,6 +729,7 @@
     },
     {
       "id": "p_zhengqiting",
+      "picture_id": "pic_zhengqiting",
       "name": "郑淇婷",
       "gender": "女",
       "generation": 30,
@@ -712,6 +749,7 @@
     },
     {
       "id": "p_qinyan",
+      "picture_id": "pic_qinyan",
       "name": "沁妍",
       "gender": "女",
       "generation": 31,
@@ -729,6 +767,7 @@
     },
     {
       "id": "p_yifan",
+      "picture_id": "pic_yifan",
       "name": "逸帆",
       "gender": "男",
       "generation": 31,
