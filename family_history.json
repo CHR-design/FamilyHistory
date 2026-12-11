@@ -491,17 +491,16 @@
       "generation": 28,
       "fatherId": "p_hanchao",
       "motherId": "p_lintao",
-      "spouseId": "p_zhanghuiying",
-      "spouseIds": [
-        "p_zhanghuiying"
-      ],
+      "spouseId": "",
+      "spouseIds": [],
       "birthDate": "",
       "deathDate": "",
-      "is_dead": true,
+      "is_dead": false,
       "origin": "",
       "bio": "学青公长子。娶普宁南溪村张惠英，育三女一子（赘子）：长女妙芝出嫁榕城，次女巧芝出嫁仙桥顶六紫服村，三女映芝招赘，赘子永佳。",
       "notes": "",
-      "achievement": ""
+      "achievement": "",
+      "courtesyName": ""
     },
     {
       "id": "p_zhanquan",
@@ -569,11 +568,12 @@
       "spouseIds": [],
       "birthDate": "",
       "deathDate": "",
-      "is_dead": true,
+      "is_dead": false,
       "origin": "",
       "bio": "",
       "notes": "学青公五子。",
-      "achievement": ""
+      "achievement": "",
+      "courtesyName": ""
     },
     {
       "id": "p_yanzhu",
@@ -601,17 +601,16 @@
       "generation": 28,
       "fatherId": "",
       "motherId": "",
-      "spouseId": "p_zhanshen",
-      "spouseIds": [
-        "p_zhanshen"
-      ],
+      "spouseId": "",
+      "spouseIds": [],
       "birthDate": "",
       "deathDate": "",
-      "is_dead": true,
+      "is_dead": false,
       "origin": "普宁南溪村",
       "bio": "",
       "notes": "展深之妻。",
-      "achievement": ""
+      "achievement": "",
+      "courtesyName": ""
     },
     {
       "id": "p_miaozhi",
